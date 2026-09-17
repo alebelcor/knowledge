@@ -19,6 +19,7 @@
 * [Interviewing in English for Spanish-speaking Developers](interviewing-in-english-for-spanish-speaking-developers.md)
 * [ITCSS](itcss.md)
 * [JavaScript](javascript.md)
+* [LLMS](llms.md)
 * [macOS](macos.md)
 * [NextDNS](nextdns.md)
 * [nodemon](nodemon.md)
