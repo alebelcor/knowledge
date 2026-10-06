@@ -13,83 +13,114 @@ pnpx skills list --global # list global skills
 pnpx skills --help # see all commands and options
 ```
 
-## Skills (global)
+## Global
 
 ```bash
 skills=(
-	# https://www.skills.sh/addyosmani/agent-skills
-	addyosmani/agent-skills
+	# https://github.com/addyosmani/agent-skills/blob/main/skills/api-and-interface-design/SKILL.md
+	addyosmani/agent-skills@api-and-interface-design
 
-	# https://www.skills.sh/addyosmani/web-quality-skills
+	# https://github.com/addyosmani/agent-skills/blob/main/skills/code-simplification/SKILL.md
+	addyosmani/agent-skills@code-simplification
+
+	# https://github.com/addyosmani/agent-skills/blob/main/skills/debugging-and-error-recovery/SKILL.md
+	addyosmani/agent-skills@debugging-and-error-recovery
+
+	# https://github.com/addyosmani/agent-skills/blob/main/skills/doubt-driven-development/SKILL.md
+	addyosmani/agent-skills@doubt-driven-development
+
+	# https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md
+	addyosmani/agent-skills@frontend-ui-engineering
+
+	# https://github.com/addyosmani/agent-skills/blob/main/skills/observability-and-instrumentation/SKILL.md
+	addyosmani/agent-skills@observability-and-instrumentation
+
+	# https://github.com/addyosmani/agent-skills/blob/main/skills/performance-optimization/SKILL.md
+	addyosmani/agent-skills@performance-optimization
+
+	# https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md
+	addyosmani/agent-skills@security-and-hardening
+
+	# https://github.com/addyosmani/agent-skills/blob/main/skills/source-driven-development/SKILL.md
+	addyosmani/agent-skills@source-driven-development
+
+	# https://github.com/addyosmani/web-quality-skills/tree/main/skills
 	addyosmani/web-quality-skills
 
-	# https://www.skills.sh/anthropics/knowledge-work-plugins/system-design
+	# https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/system-design/SKILL.md
 	anthropics/knowledge-work-plugins@system-design
 
-	# https://www.skills.sh/anthropics/knowledge-work-plugins/testing-strategy
+	# https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/testing-strategy/SKILL.md
 	anthropics/knowledge-work-plugins@testing-strategy
 
-	# https://www.skills.sh/anthropics/skills/frontend-design
+	# https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md
 	anthropics/skills@frontend-design
 
-	# https://www.skills.sh/anthropics/skills/skill-creator
+	# https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
 	anthropics/skills@skill-creator
 
-	# https://www.skills.sh/cloudflare/skills/cloudflare
+	# https://github.com/cloudflare/skills/blob/main/skills/cloudflare/SKILL.md
 	cloudflare/skills@cloudflare
 
-	# https://www.skills.sh/cloudflare/skills@workers-best/practices
+	# https://github.com/cloudflare/skills/blob/main/skills/workers-best-practices/SKILL.md
 	cloudflare/skills@workers-best-practices
 
-	# https://www.skills.sh/cloudflare/skills/wrangler
+	# https://github.com/cloudflare/skills/blob/main/skills/wrangler/SKILL.md
 	cloudflare/skills@wrangler
 
-	# https://www.skills.sh/cursor/plugins/unslop
-	cursor/plugins@unslop
+	# TODO: somehow this is no longer available through the `skills` CLI: pnpx skills add cursor/plugins --list
+	# disable-model-invocation: true
+	# https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md
+	# cursor/plugins@unslop
 
+	# TODO: somehow this is no longer available through the `skills` CLI: pnpx skills add cursor/plugins --list
+	# disable-model-invocation: true
+	# https://github.com/cursor/plugins/blob/main/pstack/skills/principle-type-system-discipline/SKILL.md
+	# cursor/plugins@principle-type-system-discipline
+
+	# TODO: somehow this is no longer available through the `skills` CLI: pnpx skills add cursor/plugins --list
+	# disable-model-invocation: true
 	# https://www.skills.sh/cursor/plugins/typescript-best-practices
-	cursor/plugins@typescript-best-practices
+	# cursor/plugins@typescript-best-practices
 
-	# https://www.skills.sh/emilkowalski/skills/apple-design
+	# https://github.com/emilkowalski/skills/blob/main/skills/apple-design/SKILL.md
 	emilkowalski/skills@apple-design
 
-	# https://www.skills.sh/emilkowalski/skills/emil-design-eng
+	# https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md
 	emilkowalski/skills@emil-design-eng
 
-	# https://www.skills.sh/getsentry/skills/commit
+	# https://github.com/getsentry/skills/blob/main/skills/commit/SKILL.md
 	getsentry/skills@commit
 
-	# https://www.skills.sh/mattpocock/skills/writing-for-agents
-	mattpocock/skills@writing-for-agents
+	# https://github.com/mattpocock/skills
+	mattpocock/skills
 
-	# https://www.skills.sh/mcollina/skills/typescript-magician
+	# https://github.com/mcollina/skills/blob/main/skills/typescript-magician/SKILL.md
 	mcollina/skills@typescript-magician
 
-	# https://www.skills.sh/obra/superpowers/using-git-worktrees
-	obra/superpowers@using-git-worktrees
-
-	# https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices
+	# https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md
 	vercel-labs/agent-skills@vercel-react-best-practices
 
-	# https://www.skills.sh/vercel-labs/agent-skills/vercel-composition-patterns
+	# https://github.com/vercel-labs/agent-skills/blob/main/skills/composition-patterns/SKILL.md
 	vercel-labs/agent-skills@vercel-composition-patterns
 
-	# https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines
+	# https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md
 	vercel-labs/agent-skills@web-design-guidelines
 
-	# https://www.skills.sh/vercel-labs/skills/find-skills
+	# https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md
 	vercel-labs/skills@find-skills
 
-	# https://www.skills.sh/wshobson/agents/modern-javascript-patterns
+	# https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md
 	wshobson/agents@modern-javascript-patterns
 
-	# https://www.skills.sh/wshobson/agents/typescript-advanced-types
+	# https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md
 	wshobson/agents@typescript-advanced-types
 )
 
 for item in "${skills[@]}"; do pnpx skills add "$item" --global; done
 ```
-## Skills (local)
+
+## Local
 
 ```bash
 skills=(
