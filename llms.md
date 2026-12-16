@@ -11,7 +11,7 @@ Find popular and/or budget LLM options:
 
 ## Budget models in OpenRouter
 
-Last update: 2026-12-01
+Last update: 2026-12-16
 
 Budget (in this case) meaning <1 USD on both its input and output per 1M tokens.
 
@@ -19,6 +19,7 @@ Budget (in this case) meaning <1 USD on both its input and output per 1M tokens.
 
 | Intelligence index | Input (USD) | Output (USD) | Name |
 |:------------------:|:-----------:|:------------:|:-----|
+| 45.0 | 0.035 | 0.22 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) |
 | 42.6 | 0.10 | 0.50 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5) |
 | 41.8 | 0.10 | 0.50 | [Muse Ember](https://openrouter.ai/meta/muse-ember) |
 | 41.1 | 0.05 | 0.20 | [Hy4 flash](https://openrouter.ai/tencent/hy4-flash) |
@@ -34,6 +35,7 @@ Budget (in this case) meaning <1 USD on both its input and output per 1M tokens.
 | Intelligence index | Input (USD) | Output (USD) | Name |
 |:------------------:|:-----------:|:------------:|:-----|
 | 37.5 | 0.02 | 0.20 | [DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) |
+| 45.0 | 0.035 | 0.22 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) |
 | 34.4 | 0.0356 | 0.0815 | [GLM 5.3 Flash](https://openrouter.ai/z-ai/glm-5.3-flash) |
 | 41.1 | 0.05 | 0.20 | [Hy4 flash](https://openrouter.ai/tencent/hy4-flash) |
 | 34.3 | 0.075 | 0.30 | [MiniMax M3.1 Flash](https://openrouter.ai/minimax/minimax-m3.1-flash) |
@@ -50,6 +52,7 @@ Budget (in this case) meaning <1 USD on both its input and output per 1M tokens.
 | 34.4 | 0.0356 | 0.0815 | [GLM 5.3 Flash](https://openrouter.ai/z-ai/glm-5.3-flash) |
 | 41.1 | 0.05 | 0.20 | [Hy4 flash](https://openrouter.ai/tencent/hy4-flash) |
 | 37.5 | 0.02 | 0.20 | [DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) |
+| 45.0 | 0.035 | 0.22 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) |
 | 34.3 | 0.075 | 0.30 | [MiniMax M3.1 Flash](https://openrouter.ai/minimax/minimax-m3.1-flash) |
 | 42.6 | 0.10 | 0.50 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5) |
 | 41.8 | 0.10 | 0.50 | [Muse Ember](https://openrouter.ai/meta/muse-ember) |
@@ -57,17 +60,9 @@ Budget (in this case) meaning <1 USD on both its input and output per 1M tokens.
 | 33.3 | 0.10 | 0.50 | [GPT-6 Luna](https://openrouter.ai/openai/gpt-6-luna) |
 | 34.3 | 0.387 | 0.783 | [MiMo-V2.6-Pro](https://openrouter.ai/xiaomi/mimo-v2.6-pro) |
 
-### Comparisons
-
-- [Claude Haiku 5.5 vs Hy4 flash](https://llm-stats.com/models/compare/claude-haiku-5-5-vs-hy4-flash)
-- [Claude Haiku 5.5 vs DeepSeek-V4.1-Flash-1017](https://llm-stats.com/models/compare/claude-haiku-5-5-vs-deepseek-v4.1-flash-1017)
-- [Claude Haiku 5.5 vs GLM-5.3-Flash](https://llm-stats.com/models/compare/claude-haiku-5-5-vs-glm-5.3-flash)
-- [DeepSeek-V4.1-Flash-1017 vs Hy4 flash](https://llm-stats.com/models/compare/deepseek-v4.1-flash-1017-vs-hy4-flash)
-- [DeepSeek-V4.1-Flash-1017 vs GLM-5.3-Flash](https://llm-stats.com/models/compare/deepseek-v4.1-flash-1017-vs-glm-5.3-flash)
-- [GLM-5.3-Flash vs Hy4 flash](https://llm-stats.com/models/compare/glm-5.3-flash-vs-hy4-flash)
-
 Currently trying:
 
+1. DeepSeek V4.1 Flash 1214
 1. Claude Haiku 5.5
 1. Hy4 flash
 1. DeepSeek V4.1 Flash 1017
