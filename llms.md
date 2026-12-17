@@ -53,7 +53,6 @@ Budget (in this case) meaning <1 USD on both its input and output per 1M tokens.
 | 34.3 | 0.075 | 0.30 | [MiniMax M3.1 Flash](https://openrouter.ai/minimax/minimax-m3.1-flash) |
 | 46.0 | 0.07 | 0.35 | [Muse Ember 1.1](https://openrouter.ai/meta/muse-ember-1.1) |
 | 42.6 | 0.10 | 0.50 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5) |
-| 41.8 | 0.10 | 0.50 | [Muse Ember](https://openrouter.ai/meta/muse-ember) |
 | 38.9 | 0.15 | 0.50 | [Inkling 2 Small](https://openrouter.ai/thinkingmachines/inkling-2-small) |
 | 33.3 | 0.10 | 0.50 | [GPT-6 Luna](https://openrouter.ai/openai/gpt-6-luna) |
 | 34.3 | 0.387 | 0.783 | [MiMo-V2.6-Pro](https://openrouter.ai/xiaomi/mimo-v2.6-pro) |
