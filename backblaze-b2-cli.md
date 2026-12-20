@@ -18,4 +18,4 @@ Sync current folder to B2:
 backblaze-b2 sync . b2://<bucket name>/<destination folder>
 ```
 
-Note: Create the destination folder in the bucket ahead of time. Then press the "Sync" button in B2 after for the files to show up.
+Note: Press the "Sync" button in B2 after for the files to show up.
