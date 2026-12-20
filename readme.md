@@ -3,6 +3,7 @@
 > My personal knowledge base
 
 * [Agent Skills](agent-skills.md)
+* [Backblaze B2 CLI](backblaze-b2-cli.md)
 * [BEM](bem.md)
 * [CSS Flexbox](css-flexbox.md)
 * [CSS Grid](css-grid.md)
